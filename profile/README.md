@@ -1,5 +1,3 @@
-[Website]: https://filamentssoftware.com/
-[Discord]: https://discord.gg/GXZsHu3KQF/
 <p align="center">
   <img width="823" height="285" alt="image" src="https://github.com/user-attachments/assets/cd51cf73-fb42-476b-9063-212d7e92babe" />
 </p>
@@ -15,6 +13,13 @@
 <p align="center">
   <img width="65" height="48" alt="image" src="https://github.com/user-attachments/assets/ebd6af8a-1a2e-4e5f-8696-83758d896f75" />
 </p>
+
+<p align="center">
+  [Discord]
+</p>
+
+[Website]: https://filamentssoftware.com/
+[Discord]: https://discord.gg/GXZsHu3KQF/
 
 <!--
 
