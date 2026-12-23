@@ -24,7 +24,3 @@
 
 <br>
 <br>
-
-<div align="center">
-  <img height="673" alt="image" src="https://github.com/user-attachments/assets/37cd6571-6eef-48f4-9d3b-16ebf4b66ecc" />
-</div>
